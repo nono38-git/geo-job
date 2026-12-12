@@ -117,6 +117,21 @@
   "ville": "Lyon 4e",
   "vuLe": "2026-12-04"
  },
+ "cooptime-annecy-tech": {
+  "contrat": "CDI",
+  "date": "2026-10-30",
+  "dep": "74",
+  "employeur": "Coop-Time",
+  "etat": "active",
+  "lat": 45.899,
+  "lon": 6.129,
+  "salaire": "28k € à 32k € / an",
+  "source": "Jooble",
+  "titre": "Technicien Géomètre (H/F)",
+  "url": "https://fr.jooble.org/desc/3952823487278581129?ckey=geometre%20topographe&rgn=133&pos=6&groupId=673&elckey=-5283706776829059803&pageType=20&p=1&sid=-5701958689502960795&jobAge=16&brelb=110&bscr=63.72377&scr=63.72377&iid=4372845277630087129",
+  "ville": "Annecy",
+  "vuLe": "2026-12-11"
+ },
  "cooptime-chambery-detection": {
   "contrat": "",
   "date": "2026-10-27",
@@ -130,6 +145,20 @@
   "url": "https://www.jobijoba.com/fr/annonce/54/49dff1b900b088819da3a456281d3d98",
   "ville": "Chambéry",
   "vuLe": "2026-12-04"
+ },
+ "degaud-frontonas-tech": {
+  "contrat": "CDI",
+  "date": "2026-12-08",
+  "dep": "38",
+  "employeur": "Agate / Groupe Degaud",
+  "etat": "active",
+  "lat": 45.645,
+  "lon": 5.188,
+  "source": "Jobijoba",
+  "titre": "Technicien Géomètre H/F",
+  "url": "https://www.jobijoba.com/fr/annonce/54/b8a50677c471d920d1882c4b248e45bc",
+  "ville": "Frontonas",
+  "vuLe": "2026-12-11"
  },
  "degaud-grenoble-foncier": {
   "aussi": "Jobijoba",
@@ -177,6 +206,20 @@
   "url": "https://recrutement.degaud.com/offre/140",
   "ville": "Grenoble",
   "vuLe": "2026-12-04"
+ },
+ "degaud-latourdupin-techexp": {
+  "contrat": "CDI",
+  "date": "2026-12-08",
+  "dep": "38",
+  "employeur": "Agate / Groupe Degaud",
+  "etat": "active",
+  "lat": 45.566,
+  "lon": 5.445,
+  "source": "Jobijoba",
+  "titre": "Technicien Géomètre Expérimenté H/F",
+  "url": "https://www.jobijoba.com/fr/annonce/54/eb3eb77813de4e4311607cb8aa0b7aef",
+  "ville": "La Tour-du-Pin",
+  "vuLe": "2026-12-11"
  },
  "degaud-tullins-geometre": {
   "aussi": "France Travail",
@@ -265,6 +308,20 @@
   "ville": "Miribel",
   "vuLe": "2026-12-04"
  },
+ "engie-annecy-alternance": {
+  "contrat": "Alternance",
+  "date": "2026-11-10",
+  "dep": "74",
+  "employeur": "ENGIE",
+  "etat": "active",
+  "lat": 45.899,
+  "lon": 6.129,
+  "source": "Jobijoba",
+  "titre": "Alternance BTS Géomètre-Topographe - Annecy (H/F)",
+  "url": "https://www.jobijoba.com/fr/annonce/54/7fd57e8d48462135475484368cddfab1",
+  "ville": "Annecy",
+  "vuLe": "2026-12-11"
+ },
  "engie-lyon-stage": {
   "contrat": "Stage",
   "date": "2026-12-02",
@@ -313,15 +370,16 @@
   "contrat": "CDI",
   "date": "2026-12-01",
   "dep": "73",
-  "employeur": "",
+  "employeur": "Cabinet Freitas",
   "etat": "active",
   "lat": 45.564,
   "lon": 5.917,
-  "source": "Nos talents nos emplois",
+  "salaire": "De 2 150 € à 2 800 € par mois",
+  "source": "Jobijoba",
   "titre": "Géomètre / Technicien(ne) détection de réseaux (H/F)",
-  "url": "https://nostalentsnosemplois.auvergnerhonealpes.fr/Grenoble-Emploi-Topographe",
+  "url": "https://www.jobijoba.com/fr/annonce/54/600f39624569a46ad89d2c0a02dda36d",
   "ville": "Chambéry / Isère",
-  "vuLe": "2026-12-04"
+  "vuLe": "2026-12-11"
  },
  "geocad-corbas-projvrd": {
   "contrat": "CDI",
@@ -575,18 +633,18 @@
  },
  "ltd-annecy-ing": {
   "contrat": "CDI",
-  "date": "2026-11-26",
+  "date": "2026-12-10",
   "dep": "74",
   "employeur": "LTD International",
   "etat": "active",
   "lat": 45.899,
   "lon": 6.129,
   "salaire": "Selon profil",
-  "source": "Meteojob",
+  "source": "Jobijoba",
   "titre": "Ingénieur Géomètre H/F",
-  "url": "https://www.meteojob.com/jobs/58314502",
+  "url": "https://www.jobijoba.com/fr/annonce/54/4206ec73fb81172ce2c77ba5dbaa9ca1",
   "ville": "Annecy",
-  "vuLe": "2026-12-04"
+  "vuLe": "2026-12-11"
  },
  "ltd-annecy-techtopo": {
   "contrat": "CDI",
@@ -602,49 +660,33 @@
   "ville": "Annecy",
   "vuLe": "2026-12-04"
  },
- "ltd-chambery-detection": {
+ "ltd-chambery-geometreexpert": {
   "contrat": "CDI",
-  "date": "2026-06-09",
+  "date": "2026-11-04",
   "dep": "73",
   "employeur": "LTD International",
   "etat": "active",
   "lat": 45.564,
   "lon": 5.917,
-  "salaire": "28 000 - 40 000 € / an",
   "source": "Jobijoba",
-  "titre": "Géomètre Détection de Réseaux (H/F), 28 000 à 40 000 €/an",
-  "url": "https://www.jobijoba.com/fr/annonce/54/3fd68bef31a0362be4e2e2f8dae63dcd",
+  "titre": "Géomètre expert / experte (H/F)",
+  "url": "https://www.jobijoba.com/fr/annonce/54/bc4add0323e6ec2cbabdcd33d0f691f0",
   "ville": "Chambéry",
-  "vuLe": "2026-12-04"
- },
- "ltd-chambery-foncier": {
-  "contrat": "CDI",
-  "date": "2026-06-09",
-  "dep": "73",
-  "employeur": "LTD International",
-  "etat": "active",
-  "lat": 45.564,
-  "lon": 5.917,
-  "salaire": "2 300 - 2 500 € / mois",
-  "source": "Jobijoba",
-  "titre": "Géomètre Foncier (H/F), 2 300 à 2 500 €/mois",
-  "url": "https://www.jobijoba.com/fr/annonce/54/f5476cca81447d111c8e540a9c100f1a",
-  "ville": "Chambéry",
-  "vuLe": "2026-12-04"
+  "vuLe": "2026-12-11"
  },
  "ltd-chambery-ingexp": {
   "contrat": "CDI",
-  "date": "2026-11-26",
+  "date": "2026-12-10",
   "dep": "73",
   "employeur": "LTD International",
   "etat": "active",
   "lat": 45.564,
   "lon": 5.917,
-  "source": "Nos talents nos emplois",
+  "source": "Jobijoba",
   "titre": "Ingénieur géomètre expérimenté (H/F)",
-  "url": "https://nostalentsnosemplois.auvergnerhonealpes.fr/Savoie-(73)-Emploi-G%C3%A9om%C3%A8tre",
+  "url": "https://www.jobijoba.com/fr/annonce/54/a7c04aa88f23089fa26542d833e66f41",
   "ville": "Chambéry",
-  "vuLe": "2026-12-04"
+  "vuLe": "2026-12-11"
  },
  "ltd-chambery-ingfoncier": {
   "contrat": "CDI",
@@ -660,39 +702,24 @@
   "ville": "Chambéry",
   "vuLe": "2026-12-04"
  },
- "ltd-chambery-techtopo-juin": {
-  "contrat": "CDI",
-  "date": "2026-06-09",
-  "dep": "73",
-  "employeur": "LTD International",
-  "etat": "active",
-  "lat": 45.564,
-  "lon": 5.917,
-  "salaire": "1 700 - 1 900 € / mois",
-  "source": "Jobijoba",
-  "titre": "Technicien Géomètre Topographe basé à Chambéry (H/F), 1 700 à 1 900 €/mois",
-  "url": "https://www.jobijoba.com/fr/annonce/54/1cfa5737b6b92313ae950fb9b36d7855",
-  "ville": "Chambéry",
-  "vuLe": "2026-12-04"
- },
  "ltd-chambery-techtopo": {
   "contrat": "CDI",
-  "date": "2026-11-12",
+  "date": "2026-12-08",
   "dep": "73",
   "employeur": "LTD International",
   "etat": "active",
   "lat": 45.564,
   "lon": 5.917,
-  "source": "Meteojob",
+  "source": "Jobijoba",
   "titre": "Technicien Géomètre Topographe (H/F)",
-  "url": "https://www.meteojob.com/jobs/58046844",
+  "url": "https://www.jobijoba.com/fr/annonce/54/b44d7ca1413932548dee09884d5a4e30",
   "ville": "Chambéry",
-  "vuLe": "2026-12-04"
+  "vuLe": "2026-12-11"
  },
  "ltd-chasse-projeteur": {
   "aussi": "Nos talents nos emplois",
   "contrat": "CDI",
-  "date": "2026-11-30",
+  "date": "2026-12-09",
   "dep": "38",
   "employeur": "LTD International",
   "etat": "active",
@@ -703,22 +730,7 @@
   "titre": "Projeteur géomètre VRD (H/F)",
   "url": "https://www.jobijoba.com/fr/annonce/54/000be3ee4b7a3b11618eab99e520e19e",
   "ville": "Chasse-sur-Rhône",
-  "vuLe": "2026-12-04"
- },
- "ltd-grenoble-geometretp": {
-  "contrat": "CDI",
-  "date": "2026-06-09",
-  "dep": "38",
-  "employeur": "LTD International",
-  "etat": "active",
-  "lat": 45.1885,
-  "lon": 5.7245,
-  "salaire": "25 000 - 32 000 € / an",
-  "source": "Jobijoba",
-  "titre": "Géomètre Travaux Publics (H/F), 25 000 à 32 000 €/an",
-  "url": "https://www.jobijoba.com/fr/annonce/54/53f964cc36283108191c71788e0bbed5",
-  "ville": "Grenoble",
-  "vuLe": "2026-12-04"
+  "vuLe": "2026-12-11"
  },
  "ltd-grenoble-ingfoncier": {
   "aussi": "Jooble",
@@ -738,31 +750,33 @@
  "ltd-grenoble-tech": {
   "aussi": "Jobijoba, Jooble, Nos talents nos emplois",
   "contrat": "CDI",
-  "date": "2026-11-14",
+  "date": "2026-12-10",
   "dep": "38",
   "employeur": "LTD International",
   "etat": "active",
   "lat": 45.1885,
   "lon": 5.7245,
-  "source": "Meteojob",
+  "salaire": "De 28 000 € à 33 000 € par an",
+  "source": "Jobijoba",
   "titre": "Technicien Géomètre (H/F)",
-  "url": "https://www.meteojob.com/jobs/58046846",
+  "url": "https://www.jobijoba.com/fr/annonce/54/642c6766434a616bd32cc612d6fc81bc",
   "ville": "Grenoble",
-  "vuLe": "2026-12-04"
+  "vuLe": "2026-12-11"
  },
  "ltd-laclusaz-operateur": {
   "contrat": "CDI",
-  "date": "2026-11-12",
+  "date": "2026-12-10",
   "dep": "74",
   "employeur": "LTD International",
   "etat": "active",
   "lat": 45.904,
   "lon": 6.424,
-  "source": "Meteojob",
+  "salaire": "De 27 000 € à 32 000 € par an",
+  "source": "Jobijoba",
   "titre": "Opérateur géomètre (H/F)",
-  "url": "https://www.meteojob.com/jobs/58046845",
+  "url": "https://www.jobijoba.com/fr/annonce/54/ee26e129376ba44fa0128fba5405967e",
   "ville": "La Clusaz",
-  "vuLe": "2026-12-04"
+  "vuLe": "2026-12-11"
  },
  "ltd-lyon-geotopoprojeteur": {
   "contrat": "CDI",
@@ -794,6 +808,34 @@
   "ville": "Lyon",
   "vuLe": "2026-12-04"
  },
+ "ltd-lyon5-geotopo": {
+  "contrat": "CDI",
+  "dateTexte": "« publiée il y a 14 jours » sur France Travail (vue le 11/12/2026)",
+  "dep": "69",
+  "employeur": "LTD International",
+  "etat": "active",
+  "lat": 45.759,
+  "lon": 4.809,
+  "source": "France Travail",
+  "titre": "Géomètre / topographe (H/F)",
+  "url": "https://candidat.francetravail.fr/offres/recherche/detail/9229768",
+  "ville": "Lyon 5e",
+  "vuLe": "2026-12-11"
+ },
+ "ltd-lyon5-techtopo": {
+  "contrat": "CDI",
+  "dateTexte": "« publiée il y a 2 jours » sur France Travail (vue le 11/12/2026)",
+  "dep": "69",
+  "employeur": "LTD International",
+  "etat": "active",
+  "lat": 45.759,
+  "lon": 4.809,
+  "source": "France Travail",
+  "titre": "Technicien Géomètre-Topographe (H/F)",
+  "url": "https://candidat.francetravail.fr/offres/recherche/detail/9607398",
+  "ville": "Lyon 5e",
+  "vuLe": "2026-12-11"
+ },
  "ltd-seynod-copro": {
   "contrat": "CDI",
   "date": "2026-11-12",
@@ -804,24 +846,9 @@
   "lon": 6.098,
   "source": "Meteojob",
   "titre": "Technicien géomètre spécialisé copropriété (H/F)",
-  "url": "https://www.meteojob.com/jobs/58046850",
+  "url": "https://www.meteojob.com/jobs/58550696",
   "ville": "Seynod (Annecy)",
-  "vuLe": "2026-12-04"
- },
- "ltd-ugine-techtopo": {
-  "contrat": "CDI",
-  "date": "2026-06-09",
-  "dep": "73",
-  "employeur": "LTD International",
-  "etat": "active",
-  "lat": 45.75,
-  "lon": 6.416,
-  "salaire": "Selon profil",
-  "source": "Jobijoba",
-  "titre": "Technicien Géomètre-Topographe basé à Ugine (H/F)",
-  "url": "https://www.jobijoba.com/fr/annonce/54/f9e9e83e1f6d0970fbb547ba1e606c8f",
-  "ville": "Ugine",
-  "vuLe": "2026-12-04"
+  "vuLe": "2026-12-11"
  },
  "ltd-valence-foncier": {
   "aussi": "Nos talents nos emplois",
@@ -854,20 +881,34 @@
   "ville": "Valence",
   "vuLe": "2026-12-04"
  },
+ "ltd-venissieux-geotopo": {
+  "contrat": "CDI",
+  "dateTexte": "« publiée il y a 2 jours » sur France Travail (vue le 11/12/2026)",
+  "dep": "69",
+  "employeur": "LTD International",
+  "etat": "active",
+  "lat": 45.697,
+  "lon": 4.886,
+  "source": "France Travail",
+  "titre": "Géomètre / topographe (H/F)",
+  "url": "https://candidat.francetravail.fr/offres/recherche/detail/9607134",
+  "ville": "Vénissieux",
+  "vuLe": "2026-12-11"
+ },
  "manpower-grenoble-cartotopo": {
   "contrat": "CDI",
-  "date": "2026-09-29",
+  "date": "2026-12-08",
   "dep": "38",
   "employeur": "Manpower (pour un client)",
   "etat": "active",
-  "lat": 45.1885,
-  "lon": 5.7245,
-  "salaire": "28 000 - 35 000 € / an",
-  "source": "HelloWork",
-  "titre": "Cartographe Topographe H/F",
-  "url": "https://www.hellowork.com/fr-fr/emplois/83913060.html",
-  "ville": "Grenoble",
-  "vuLe": "2026-12-04"
+  "lat": 45.243,
+  "lon": 5.884,
+  "salaire": "De 26 000 € à 28 000 € par an",
+  "source": "Jobijoba",
+  "titre": "Cartographe Topographe Villard-Bonnot (H/F)",
+  "url": "https://www.jobijoba.com/fr/annonce/54/561bb68e4e233bd1816b9a502fa02d19",
+  "ville": "Villard-Bonnot",
+  "vuLe": "2026-12-11"
  },
  "manpower-lyon-assistopo": {
   "contrat": "Intérim",
@@ -896,6 +937,20 @@
   "url": "https://www.hellowork.com/fr-fr/emplois/84129266.html",
   "ville": "Grenoble",
   "vuLe": "2026-12-04"
+ },
+ "metro-grenoble-geotopo2": {
+  "contrat": "Fonction publique (contractuel)",
+  "date": "2026-12-09",
+  "dep": "38",
+  "employeur": "Grenoble-Alpes Métropole",
+  "etat": "active",
+  "lat": 45.1885,
+  "lon": 5.7245,
+  "source": "RDV emploi public",
+  "titre": "Géomètre topographe (F/H)",
+  "url": "https://rdvemploipublic.fr/offres/geometre-topographe-f-h-38-o038261209000631",
+  "ville": "Grenoble",
+  "vuLe": "2026-12-11"
  },
  "mpc-allonzier-geotopo": {
   "contrat": "CDI",
@@ -997,6 +1052,20 @@
   "url": "https://www.hellowork.com/fr-fr/emplois/83742862.html",
   "ville": "Vaulx-en-Velin",
   "vuLe": "2026-12-04"
+ },
+ "randstad-rillieux-operateur": {
+  "contrat": "CDI",
+  "dateTexte": "« publiée il y a 10 jours » sur France Travail (vue le 11/12/2026)",
+  "dep": "69",
+  "employeur": "Randstad (pour un client)",
+  "etat": "active",
+  "lat": 45.821,
+  "lon": 4.899,
+  "source": "France Travail",
+  "titre": "Opérateur géomètre-topographe (F/H)",
+  "url": "https://candidat.francetravail.fr/offres/recherche/detail/9381083",
+  "ville": "Rillieux-la-Pape",
+  "vuLe": "2026-12-11"
  },
  "savoieinterim-albertville-geotopo": {
   "contrat": "Intérim / à préciser",
@@ -1117,6 +1186,21 @@
   "url": "https://www.jobijoba.com/fr/annonce/54/6a3d74d09df5b2445db57429044d989f",
   "ville": "Chambéry",
   "vuLe": "2026-12-04"
+ },
+ "startpeople-villardbonnot-cartotopo": {
+  "contrat": "Intérim",
+  "date": "2026-12-08",
+  "dep": "38",
+  "employeur": "Start People (intérim, pour un client)",
+  "etat": "active",
+  "lat": 45.243,
+  "lon": 5.884,
+  "salaire": "14,5 € à 14,59 € de l'heure",
+  "source": "Jobijoba",
+  "titre": "Agent technique cartographe - topographe H/F",
+  "url": "https://www.jobijoba.com/fr/annonce/54/3d71bd4890a5e245e98471ba0165c1fc",
+  "ville": "Villard-Bonnot",
+  "vuLe": "2026-12-11"
  },
  "survey-lyon-detection": {
   "contrat": "",
