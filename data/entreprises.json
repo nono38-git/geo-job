@@ -194,8 +194,8 @@
   "lat": 45.078,
   "lon": 5.771,
   "nom": "AlphaGéo (repris par Agate)",
-  "note": "Agence de Vizille, reprise par Agate Géomètres-Experts (groupe Degaud). Candidater via le site du groupe.",
-  "recrute": false,
+  "note": "Agence de Vizille, reprise par Agate Géomètres-Experts (groupe Degaud). Offre de géomètre foncier à Vizille (décembre 2026), candidature via le site du groupe.",
+  "recrute": true,
   "specialite": "Géomètre-expert",
   "ville": "Vizille"
  },
@@ -462,9 +462,10 @@
   "lat": 45.62,
   "lon": 5.885,
   "nom": "Cabinet Freitas",
-  "recrute": false,
+  "recrute": true,
   "specialite": "Travaux de topographie",
-  "ville": "Voglans"
+  "ville": "Voglans",
+  "note": "Offre de géomètre / technicien détection de réseaux à Chambéry (décembre 2026)."
  },
  "cabinet-gsm-savoyet-chatron-yenne": {
   "adresse": "Le Lys, chemin du Port, 73170 Yenne",
@@ -1690,9 +1691,10 @@
   "lat": 46,
   "lon": 6.118,
   "nom": "MPC Géomètres-Experts & Associés",
-  "recrute": false,
+  "recrute": true,
   "specialite": "Géomètre-expert",
-  "ville": "Allonzier-la-Caille"
+  "ville": "Allonzier-la-Caille",
+  "note": "Deux offres de géomètre topographe (Allonzier-la-Caille, Saint-Jean-de-Sixt)."
  },
  "mts-lyon": {
   "dep": "69",

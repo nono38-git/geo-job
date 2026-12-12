@@ -1,26 +1,203 @@
-{"scan":{"derniereMaj":"2026-12-11","note":"88 offres après la synchro du 11 décembre (11 nouvelles, 9 republiées mises à jour, 5 retirées car publiées il y a plus de 6 mois). Mise à jour automatique chaque vendredi à 1h."},
-"bilan":{"titre":"Bilan de la MAJ du 11/12/2026","jour":"2026-12-11",
-"synchro":{"debut":"2026-12-11T05:25:48Z","fin":"2026-12-11T05:32:17Z","duree_min":7,"pages_lues":84,"refus":17,"pages_par_type":[{"pages":65,"type":"vérification des annonces déjà dans l'appli"},{"pages":19,"type":"listes des sites d'offres (HelloWork, Jobijoba, France Travail, Meteojob, Nos talents, Jooble, emploi public)"}]},
-"notes":["Première synchro complète, lancée à la demande d'Ad. Ensuite : chaque vendredi à 1h.","9 annonces republiées avec une nouvelle date ou un nouveau lien (surtout LTD International à Grenoble, Chambéry, Annecy, La Clusaz, Seynod, Chasse-sur-Rhône). L'offre de détection de réseaux de Chambéry est celle du Cabinet Freitas (salaire ajouté) ; l'offre Manpower de cartographe-topographe est à Villard-Bonnot.","17 pages n'ont pas pu être relues (refus ou limite des sites, surtout HelloWork et France Travail) : ces offres restent affichées, elles seront revérifiées vendredi.","Non ajoutées : Fillinges, Bogève, Thonon, Saint-Julien, Annemasse, Dardilly (plus de 100 km) ; offres DGE Intérim et LTD de septembre vues seulement en copie ancienne ; postes commerciaux, hydroélectricité et formateur sans lien direct avec la topo."],
-"offres":{"avant":82,"apres":88,"plus":11,"moins":5,"expirees":2},
-"entreprises":{"avant":220,"apres":220,"plus":0,"moins":0},
-"cout_api":{"base":"Estimation sans vraie clé, au même tarif par page que GRRR Events (test complet du 05/12).","estime":false,"maj_par_mois":4.33,"pages_lues":84,"prudence_haiku_mois":2.34,"modeles":[{"modele":"Haiku","note":"conseillé","par_maj":0.27,"par_mois":1.17},{"modele":"Sonnet","note":"plus fort","par_maj":3.36,"par_mois":14.53},{"modele":"Opus","note":"le plus fort","par_maj":6.71,"par_mois":29.03}]},
-"ajouts_offres":[
-{"titre":"Technicien Géomètre (H/F)","employeur":"Coop-Time","ville":"Annecy","detail":"28k € à 32k € / an","url":"https://fr.jooble.org/desc/3952823487278581129"},
-{"titre":"Technicien Géomètre H/F","employeur":"Agate / Groupe Degaud","ville":"Frontonas","detail":"2026-12-08","url":"https://www.jobijoba.com/fr/annonce/54/b8a50677c471d920d1882c4b248e45bc"},
-{"titre":"Technicien Géomètre Expérimenté H/F","employeur":"Agate / Groupe Degaud","ville":"La Tour-du-Pin","detail":"2026-12-08","url":"https://www.jobijoba.com/fr/annonce/54/eb3eb77813de4e4311607cb8aa0b7aef"},
-{"titre":"Alternance BTS Géomètre-Topographe - Annecy (H/F)","employeur":"ENGIE","ville":"Annecy","detail":"2026-11-10","url":"https://www.jobijoba.com/fr/annonce/54/7fd57e8d48462135475484368cddfab1"},
-{"titre":"Géomètre expert / experte (H/F)","employeur":"LTD International","ville":"Chambéry","detail":"2026-11-04","url":"https://www.jobijoba.com/fr/annonce/54/bc4add0323e6ec2cbabdcd33d0f691f0"},
-{"titre":"Géomètre / topographe (H/F)","employeur":"LTD International","ville":"Lyon 5e","url":"https://candidat.francetravail.fr/offres/recherche/detail/9229768"},
-{"titre":"Technicien Géomètre-Topographe (H/F)","employeur":"LTD International","ville":"Lyon 5e","url":"https://candidat.francetravail.fr/offres/recherche/detail/9607398"},
-{"titre":"Géomètre / topographe (H/F)","employeur":"LTD International","ville":"Vénissieux","url":"https://candidat.francetravail.fr/offres/recherche/detail/9607134"},
-{"titre":"Géomètre topographe (F/H)","employeur":"Grenoble-Alpes Métropole","ville":"Grenoble","detail":"2026-12-09","url":"https://rdvemploipublic.fr/offres/geometre-topographe-f-h-38-o038261209000631"},
-{"titre":"Opérateur géomètre-topographe (F/H)","employeur":"Randstad (pour un client)","ville":"Rillieux-la-Pape","url":"https://candidat.francetravail.fr/offres/recherche/detail/9381083"},
-{"titre":"Agent technique cartographe - topographe H/F","employeur":"Start People (intérim, pour un client)","ville":"Villard-Bonnot","detail":"14,5 € à 14,59 € de l'heure","url":"https://www.jobijoba.com/fr/annonce/54/3d71bd4890a5e245e98471ba0165c1fc"}],
-"retires_offres":[
-{"titre":"Géomètre Détection de Réseaux (H/F), 28 000 à 40 000 €/an","employeur":"LTD International","ville":"Chambéry","detail":"publiée le 09/06/2026 : plus de 6 mois"},
-{"titre":"Géomètre Foncier (H/F), 2 300 à 2 500 €/mois","employeur":"LTD International","ville":"Chambéry","detail":"publiée le 09/06/2026 : plus de 6 mois"},
-{"titre":"Technicien Géomètre Topographe basé à Chambéry (H/F), 1 700 à 1 900 €/mois","employeur":"LTD International","ville":"Chambéry","detail":"publiée le 09/06/2026 : plus de 6 mois"},
-{"titre":"Géomètre Travaux Publics (H/F), 25 000 à 32 000 €/an","employeur":"LTD International","ville":"Grenoble","detail":"publiée le 09/06/2026 : plus de 6 mois"},
-{"titre":"Technicien Géomètre-Topographe basé à Ugine (H/F)","employeur":"LTD International","ville":"Ugine","detail":"publiée le 09/06/2026 : plus de 6 mois"}],
-"ajouts_entreprises":[],"retires_entreprises":[]}}
+{
+ "scan": {
+  "derniereMaj": "2026-12-12",
+  "note": "105 offres après la mise à jour complète du 12 décembre (17 nouvelles, 15 mises à jour). Mise à jour automatique chaque vendredi à 1h."
+ },
+ "bilan": {
+  "titre": "Bilan de la MAJ du 12/12/2026",
+  "jour": "2026-12-12",
+  "synchro": {
+   "debut": "2026-12-12T12:02:15Z",
+   "fin": "2026-12-12T12:08:00Z",
+   "duree_min": 6,
+   "pages_lues": 47,
+   "refus": 13,
+   "pages_par_type": [
+    {
+     "type": "vérification des annonces déjà dans l'appli",
+     "pages": 22
+    },
+    {
+     "type": "listes des sites d'offres (Jobijoba, HelloWork, Meteojob, Jooble, Nos talents, emploi public)",
+     "pages": 16
+    },
+    {
+     "type": "site carrières Degaud et annonces nouvelles",
+     "pages": 9
+    }
+   ]
+  },
+  "notes": [
+   "Mise à jour complète demandée par Ad le 12/12 (en plus de la synchro du vendredi).",
+   "17 offres ajoutées, surtout LTD International (Grenoble, Annecy, Lyon, Morestel, Saint-Priest) et le groupe Degaud (Setis métrologie à Grenoble, géomètre foncier à Vizille), plus Guintoli à Annecy.",
+   "15 offres mises à jour : dates de republication, salaires trouvés (Geo Consult, Sintegra, Randstad, Exaltan, LTD Chambéry et Seynod), offre Coop-Time maintenant à Chapareillan.",
+   "3 entreprises passées en « Recrute » : Cabinet Freitas, MPC Géomètres-Experts, AlphaGéo (Agate Vizille).",
+   "13 pages refusées (France Travail et HelloWork bloquent souvent la lecture des annonces) : ces offres restent affichées.",
+   "Non ajoutées : Montréal-la-Cluse, Châteauneuf-du-Rhône, Dardilly, Thonon, Saint-Julien (plus de 100 km) ; postes technico-commerciaux (Sintegra, APEC) ; intérim du CDG 69 (lieu exact non indiqué)."
+  ],
+  "offres": {
+   "avant": 88,
+   "apres": 105,
+   "plus": 17,
+   "moins": 0,
+   "expirees": 0
+  },
+  "entreprises": {
+   "avant": 220,
+   "apres": 220,
+   "plus": 0,
+   "moins": 0
+  },
+  "cout_api": {
+   "base": "Estimation sans vraie clé, au même tarif par page que GRRR Events (test complet du 05/12).",
+   "estime": false,
+   "maj_par_mois": 4.33,
+   "pages_lues": 47,
+   "prudence_haiku_mois": 1.3,
+   "modeles": [
+    {
+     "modele": "Haiku",
+     "note": "conseillé",
+     "par_maj": 0.15,
+     "par_mois": 0.65
+    },
+    {
+     "modele": "Sonnet",
+     "note": "plus fort",
+     "par_maj": 1.88,
+     "par_mois": 8.13
+    },
+    {
+     "modele": "Opus",
+     "note": "le plus fort",
+     "par_maj": 3.75,
+     "par_mois": 16.25
+    }
+   ]
+  },
+  "ajouts_offres": [
+   {
+    "titre": "Géomètre H/F, métrologie et mesure industrielle (relevés, scan 3D, laser tracker)",
+    "employeur": "Setis / Groupe Degaud",
+    "ville": "Grenoble",
+    "detail": "Selon profil et expérience, + primes de nuitées et de disponibilité",
+    "url": "https://recrutement.degaud.com/offre/153"
+   },
+   {
+    "titre": "Géomètre foncier H/F",
+    "employeur": "Agate / Groupe Degaud",
+    "ville": "Vizille",
+    "detail": "Selon profil et expérience",
+    "url": "https://recrutement.degaud.com/offre/149"
+   },
+   {
+    "titre": "Géomètre Topographe H/F",
+    "employeur": "Guintoli (groupe NGE)",
+    "ville": "Annecy",
+    "detail": "2026-12-08",
+    "url": "https://www.jobijoba.com/fr/annonce/54/a1b5cabeb6e3d39ba1a0c3b20f5cb3fe"
+   },
+   {
+    "titre": "Géomètre / topographe (H/F), pour un cabinet de géomètres-experts",
+    "employeur": "LTD International",
+    "ville": "Annecy",
+    "detail": "Selon profil",
+    "url": "https://www.jobijoba.com/fr/annonce/54/11514f20a8e558022dccd1f0e8d6ff02"
+   },
+   {
+    "titre": "Technicien détection de réseaux (H/F)",
+    "employeur": "LTD International",
+    "ville": "Annecy",
+    "detail": "2026-12-08",
+    "url": "https://fr.jooble.org/jdp/-5670808704407762864"
+   },
+   {
+    "titre": "Dessinateur VRD Covadis, réseaux et aménagement urbain (H/F)",
+    "employeur": "LTD International",
+    "ville": "Annecy",
+    "detail": "2026-12-09",
+    "url": "https://fr.jooble.org/jdp/-4325262382661388304"
+   },
+   {
+    "titre": "Assistant géomètre topographe TP (H/F)",
+    "employeur": "LTD International",
+    "ville": "Grenoble",
+    "detail": "2026-12-10",
+    "url": "https://fr.jooble.org/rjdp/-3631632504621493757"
+   },
+   {
+    "titre": "Technicien détection de réseaux (H/F)",
+    "employeur": "LTD International",
+    "ville": "Grenoble",
+    "detail": "30 000 - 35 000 € / an",
+    "url": "https://fr.jooble.org/jdp/-1696565852357832349"
+   },
+   {
+    "titre": "Ingénieur métrologie, topographie industrielle (H/F)",
+    "employeur": "LTD International",
+    "ville": "Grenoble",
+    "detail": "2026-12-09",
+    "url": "https://fr.jooble.org/jdp/-6815467651219576991"
+   },
+   {
+    "titre": "Dessinateur VRD Covadis, réseaux et aménagement urbain (H/F)",
+    "employeur": "LTD International",
+    "ville": "Grenoble",
+    "detail": "2026-11-19",
+    "url": "https://fr.jooble.org/jdp/7381954998825738706"
+   },
+   {
+    "titre": "Opérateur géomètre (H/F)",
+    "employeur": "LTD International",
+    "ville": "Lyon 4e",
+    "detail": "25 000 à 30 000 € par an",
+    "url": "https://www.jobijoba.com/fr/annonce/54/66ddad742aedf10fb4124d295e3e6944"
+   },
+   {
+    "titre": "Ingénieur géomètre (H/F)",
+    "employeur": "LTD International",
+    "ville": "Lyon",
+    "detail": "2026-12-10",
+    "url": "https://www.jobijoba.com/fr/annonce/54/a707853257b6815aceff9715f645a29c"
+   },
+   {
+    "titre": "Ingénieur géomètre (H/F), premier poste en cabinet",
+    "employeur": "LTD International",
+    "ville": "Vénissieux",
+    "detail": "30 000 à 35 000 € par an",
+    "url": "https://www.jobijoba.com/fr/annonce/54/545c89c628c79c6ff0bd160dcc06c017"
+   },
+   {
+    "titre": "Technicien(ne) détection réseaux (H/F)",
+    "employeur": "LTD International",
+    "ville": "Villeurbanne",
+    "detail": "25 000 à 30 000 € par an",
+    "url": "https://www.jobijoba.com/fr/annonce/54/d831bbafc0d877001e3ab915ac7f4c17"
+   },
+   {
+    "titre": "Projeteur VRD (H/F)",
+    "employeur": "LTD International",
+    "ville": "Lyon",
+    "detail": "2026-12-10",
+    "url": "https://www.jobijoba.com/fr/annonce/54/6cafb54d5b1e7c66094c7ccf928efde9"
+   },
+   {
+    "titre": "Géomètre technicien spécialisé détection de réseaux H/F",
+    "employeur": "LTD International",
+    "ville": "Morestel",
+    "detail": "26 000 - 29 000 € / an",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86443331.html"
+   },
+   {
+    "titre": "Dessinateur projeteur géomètre H/F",
+    "employeur": "LTD International",
+    "ville": "Saint-Priest",
+    "detail": "29 000 - 34 000 € / an",
+    "url": "https://www.hellowork.com/fr-fr/emplois/86275913.html"
+   }
+  ],
+  "retires_offres": [],
+  "ajouts_entreprises": [],
+  "retires_entreprises": []
+ }
+}
