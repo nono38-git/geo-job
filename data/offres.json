@@ -166,7 +166,7 @@
  "degaud-grenoble-foncier": {
   "aussi": "Jobijoba",
   "contrat": "CDI",
-  "date": "2026-12-07",
+  "date": "2026-12-16",
   "dateTexte": "",
   "dep": "38",
   "employeur": "Agate / Groupe Degaud",
@@ -178,14 +178,14 @@
   "titre": "Responsable du service Action juridique et foncière H/F",
   "url": "https://recrutement.degaud.com/offre/147",
   "ville": "Grenoble",
-  "vuLe": "2026-12-12"
+  "vuLe": "2026-12-18"
  },
  "degaud-grenoble-geometre-gbii": {
   "contrat": "CDI ou CDD",
   "dateTexte": "en ligne le 04/12/2026 (date de publication non indiquée)",
   "dep": "38",
   "employeur": "Agate / Groupe Degaud",
-  "etat": "active",
+  "etat": "expiree",
   "lat": 45.1885,
   "lon": 5.7245,
   "salaire": "Selon expérience",
@@ -193,7 +193,7 @@
   "titre": "Géomètre H/F (GBII)",
   "url": "https://recrutement.degaud.com/offre/141",
   "ville": "Grenoble",
-  "vuLe": "2026-12-04"
+  "vuLe": "2026-12-18"
  },
  "degaud-grenoble-metrologie": {
   "titre": "Géomètre H/F, métrologie et mesure industrielle (relevés, scan 3D, laser tracker)",
@@ -387,9 +387,24 @@
   "ville": "Villeurbanne",
   "vuLe": "2026-12-04"
  },
+ "euclyd-valence-detection": {
+  "titre": "Géomètre topographe détection de réseaux H/F",
+  "employeur": "Euclyd",
+  "ville": "Valence",
+  "dep": "26",
+  "lat": 44.933,
+  "lon": 4.892,
+  "contrat": "CDI",
+  "date": "2026-12-15",
+  "source": "HelloWork",
+  "url": "https://www.hellowork.com/fr-fr/emplois/86529313.html",
+  "etat": "active",
+  "vuLe": "2026-12-18",
+  "salaire": "3 000 - 3 500 € brut / mois"
+ },
  "exaltan-chabaniere-ingtopo": {
   "contrat": "CDI",
-  "date": "2026-11-25",
+  "date": "2026-12-16",
   "dep": "69",
   "employeur": "Exaltan RH, pour une PME de TP",
   "etat": "active",
@@ -399,7 +414,7 @@
   "titre": "Ingénieur Géomètre-Topographe H/F (PME de travaux publics)",
   "url": "https://en.wizbii.com/company/exaltan-rh/job/ingenieur-geometre-topographe-h-f-41",
   "ville": "Chabanière",
-  "vuLe": "2026-12-12",
+  "vuLe": "2026-12-18",
   "salaire": "38 000 à 44 000 € par an"
  },
  "ft-detection-chambery": {
@@ -435,7 +450,7 @@
  },
  "geocad-corbas-projvrd2": {
   "contrat": "CDI",
-  "date": "2026-12-03",
+  "date": "2026-12-16",
   "dep": "69",
   "employeur": "Geocad",
   "etat": "active",
@@ -446,7 +461,7 @@
   "titre": "Géomètre Topographe Projeteur VRD H/F",
   "url": "https://www.hellowork.com/fr-fr/emplois/86158479.html",
   "ville": "Corbas",
-  "vuLe": "2026-12-04"
+  "vuLe": "2026-12-18"
  },
  "geocad-corbas-referent": {
   "contrat": "",
@@ -851,11 +866,12 @@
   "lat": 45.1885,
   "lon": 5.7245,
   "contrat": "",
-  "date": "2026-11-19",
+  "date": "2026-12-17",
   "source": "Jooble",
-  "url": "https://fr.jooble.org/jdp/7381954998825738706",
+  "url": "https://fr.jooble.org/desc/4677846901597728943",
   "etat": "active",
-  "vuLe": "2026-12-12"
+  "vuLe": "2026-12-18",
+  "salaire": "30 000 - 35 000 € / an"
  },
  "ltd-grenoble-detection": {
   "titre": "Technicien détection de réseaux (H/F)",
@@ -931,6 +947,20 @@
   "url": "https://www.jobijoba.com/fr/annonce/54/ee26e129376ba44fa0128fba5405967e",
   "ville": "La Clusaz",
   "vuLe": "2026-12-11"
+ },
+ "ltd-lyon-detection": {
+  "titre": "Technicien(ne) de détection de réseaux enterrés (H/F)",
+  "employeur": "LTD International",
+  "ville": "Lyon",
+  "dep": "69",
+  "lat": 45.764,
+  "lon": 4.835,
+  "contrat": "",
+  "date": "2026-12-13",
+  "source": "Jobijoba",
+  "url": "https://www.jobijoba.com/fr/annonce/54/e33359420977eeec57cb1152ef1c4fb9",
+  "etat": "active",
+  "vuLe": "2026-12-18"
  },
  "ltd-lyon-geotopoprojeteur": {
   "contrat": "CDI",
@@ -1063,6 +1093,51 @@
   "ville": "Seynod (Annecy)",
   "vuLe": "2026-12-12",
   "salaire": "33 000 - 38 000 € / an"
+ },
+ "ltd-stjeandebournay-detection": {
+  "titre": "Opérateur(trice) détection et géoréférencement de réseaux (H/F)",
+  "employeur": "LTD International",
+  "ville": "Saint-Jean-de-Bournay",
+  "dep": "38",
+  "lat": 45.501,
+  "lon": 5.138,
+  "contrat": "",
+  "date": "2026-12-11",
+  "source": "Jobijoba",
+  "url": "https://www.jobijoba.com/fr/annonce/54/375b15ae46d017dc1f8f5e693e8e48b7",
+  "etat": "active",
+  "vuLe": "2026-12-18",
+  "salaire": "24 000 à 28 000 € par an",
+  "aussi": "Nos talents nos emplois"
+ },
+ "ltd-stjeandebournay-operateur": {
+  "titre": "Opérateur / opératrice géomètre-topographe (H/F)",
+  "employeur": "LTD International",
+  "ville": "Saint-Jean-de-Bournay",
+  "dep": "38",
+  "lat": 45.501,
+  "lon": 5.138,
+  "contrat": "",
+  "date": "2026-12-13",
+  "source": "Jobijoba",
+  "url": "https://www.jobijoba.com/fr/annonce/54/14aafc3ea777e3e5b536a9b883739667",
+  "etat": "active",
+  "vuLe": "2026-12-18"
+ },
+ "ltd-stpriest-detection": {
+  "titre": "Technicien(ne) en détection de réseaux (H/F)",
+  "employeur": "LTD International",
+  "ville": "Saint-Priest",
+  "dep": "69",
+  "lat": 45.696,
+  "lon": 4.944,
+  "contrat": "",
+  "date": "2026-12-12",
+  "source": "Jobijoba",
+  "url": "https://www.jobijoba.com/fr/annonce/54/4572be8ef9e999404631f13b5f91ef4e",
+  "etat": "active",
+  "vuLe": "2026-12-18",
+  "salaire": "25 000 à 30 000 € par an"
  },
  "ltd-stpriest-projeteur": {
   "titre": "Dessinateur projeteur géomètre H/F",
@@ -1229,7 +1304,7 @@
  },
  "mpc-stjeandesixt-geotopo": {
   "contrat": "CDI",
-  "date": "2026-11-16",
+  "date": "2026-12-17",
   "dep": "74",
   "employeur": "MPC Géomètres Experts & Associés",
   "etat": "active",
@@ -1239,7 +1314,8 @@
   "titre": "Géomètre topographe polyvalent H/F",
   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216LZQJ",
   "ville": "Saint-Jean-de-Sixt",
-  "vuLe": "2026-12-04"
+  "vuLe": "2026-12-18",
+  "aussi": "HelloWork, Jobijoba"
  },
  "neocapture-genas-tech": {
   "contrat": "",
@@ -1269,6 +1345,20 @@
   "url": "https://candidat.francetravail.fr/offres/recherche/detail/215MKPR",
   "ville": "Annecy",
   "vuLe": "2026-12-04"
+ },
+ "nge-stpriest-projeteurvrd": {
+  "titre": "Projeteur VRD terrassement H/F",
+  "employeur": "NGE Génie Civil",
+  "ville": "Saint-Priest",
+  "dep": "69",
+  "lat": 45.696,
+  "lon": 4.944,
+  "contrat": "",
+  "date": "2026-12-16",
+  "source": "Jobijoba",
+  "url": "https://www.jobijoba.com/fr/annonce/54/304903c3a9e8cbff02229b90a510bfd3",
+  "etat": "active",
+  "vuLe": "2026-12-18"
  },
  "proman-lyon-techtopo": {
   "contrat": "CDI",
@@ -1347,7 +1437,7 @@
  "sintegra-montbonnot-ingjunior": {
   "aussi": "France Travail, Nos talents nos emplois",
   "contrat": "CDI",
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "dep": "38",
   "employeur": "Sintegra",
   "etat": "active",
@@ -1357,8 +1447,8 @@
   "titre": "Ingénieur géomètre junior (H/F)",
   "url": "https://www.jobijoba.com/fr/annonce/54/88ee022ed3916d47927ff453064ab0f4",
   "ville": "Montbonnot-Saint-Martin",
-  "vuLe": "2026-12-12",
-  "salaire": "2 200 € par mois"
+  "vuLe": "2026-12-18",
+  "salaire": "2 200 à 2 700 € par mois (selon les annonces)"
  },
  "sintegra-montbonnot-tech": {
   "contrat": "CDI",
@@ -1377,9 +1467,9 @@
   "aussi": "Jooble"
  },
  "sintegra-montbonnot-techtopo": {
-  "aussi": "France Travail, Jobijoba",
+  "aussi": "France Travail, Jobijoba, Jooble",
   "contrat": "CDI 35 h",
-  "date": "2026-11-28",
+  "date": "2026-12-16",
   "dep": "38",
   "employeur": "Sintegra (groupe Geofit)",
   "etat": "active",
@@ -1390,7 +1480,7 @@
   "titre": "Technicien Géomètre Topographe H/F (2 000 à 2 400 €/mois)",
   "url": "https://www.hellowork.com/fr-fr/emplois/74979915.html",
   "ville": "Montbonnot-Saint-Martin",
-  "vuLe": "2026-12-04"
+  "vuLe": "2026-12-18"
  },
  "sixense-voiron-techgeo": {
   "contrat": "CDI",
@@ -1531,7 +1621,7 @@
  "systea-annecy-techtopo": {
   "aussi": "HelloWork (Systea Energie)",
   "contrat": "CDI",
-  "date": "2026-11-24",
+  "date": "2026-12-14",
   "dep": "74",
   "employeur": "Systea Infrastructures",
   "etat": "active",
@@ -1542,7 +1632,7 @@
   "titre": "Technicien·ne Géomètre-Topographe H/F",
   "url": "https://candidat.francetravail.fr/offres/recherche/detail/8234647",
   "ville": "Annecy",
-  "vuLe": "2026-12-04"
+  "vuLe": "2026-12-18"
  },
  "talentshandicap-lyon-ingtopo": {
   "aussi": "Agefiph (Talents Handicap)",
